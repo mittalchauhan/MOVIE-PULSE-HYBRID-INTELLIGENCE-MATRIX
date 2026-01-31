@@ -1,4 +1,4 @@
-## MOVIE-PULSE-HYBRID-INTELLIGENCE-MATRIX
+## 🎬 MOVIE-PULSE-HYBRID-INTELLIGENCE-MATRIX
 
 ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.20+-FF4B4B.svg)
