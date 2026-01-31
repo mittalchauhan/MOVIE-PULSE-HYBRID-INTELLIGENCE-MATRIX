@@ -1,5 +1,4 @@
-## 🧬 MOVIE-PULSE-HYBRID-INTELLIGENCE-MATRIX
-### Strategic Dual-Engine Recommendation Infrastructure
+## MOVIE-PULSE-HYBRID-INTELLIGENCE-MATRIX
 
 ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.20+-FF4B4B.svg)
@@ -7,24 +6,22 @@
 
 **MoviePulse** is an enterprise-grade recommendation system that integrates **NLP-driven Content Filtering** with **SVD Matrix Factorization**. By blending metadata analysis (genres, cast, crew) with predictive user-item modeling, the system provides a sophisticated "Hybrid" approach to movie discovery.
 
----
-
-### System Overview
+## System Overview
 ---
 ![Dashboard](assets/dashboard_overview.png)
 ---
 
-### Engine Configuration
+## Engine Configuration
 ---
 ![Engine](assets/engine_configuration.png)
 ---
 
-### Strategy Matrix
+## Strategy Matrix
 ---
 ![Matrix](assets/strategy_matrix.png)
 ---
 
-### Logic Analytics
+## Logic Analytics
 ---
 ![Logic](assets/logic_analytics.png)
 ---
